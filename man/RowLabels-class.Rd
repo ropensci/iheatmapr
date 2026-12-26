@@ -25,6 +25,10 @@ orientation}
 \item{\code{textangle}}{angle for text}
 
 \item{\code{font}}{list of font attributes}
+
+\item{\code{xanchor}}{horizontal anchor for text}
+
+\item{\code{yanchor}}{vertical anchor for text}
 }}
 
 \seealso{

@@ -333,6 +333,8 @@ setClass("ColumnTitle",
 #' orientation
 #' @slot textangle angle for text
 #' @slot font list of font attributes
+#' @slot xanchor horizontal anchor for text
+#' @slot yanchor vertical anchor for text
 #' @aliases RowLabels
 #' @seealso \code{\link{add_row_labels}}
 #' @keywords internal
@@ -342,7 +344,11 @@ setClass("RowLabels",
                       positions = "numeric",
                       side = "character",
                       textangle = "numeric",
-                      font = "list"),
+                      font = "list",
+                      xanchor = "character",
+                      yanchor = "character"),
+         prototype = list(xanchor = character(0),
+                          yanchor = character(0)),
          contains = "IheatmapAnnotation")
 
 #' ColumnLabels
@@ -356,6 +362,8 @@ setClass("RowLabels",
 #' orientation
 #' @slot textangle angle for text
 #' @slot font list of font attributes
+#' @slot xanchor horizontal anchor for text
+#' @slot yanchor vertical anchor for text
 #' @aliases ColumnLabels
 #' @seealso \code{\link{add_col_labels}}
 #' @keywords internal
@@ -365,7 +373,11 @@ setClass("ColumnLabels",
                       positions = "numeric",
                       side = "character",
                       textangle = "numeric",
-                      font = "list"),
+                      font = "list",
+                      xanchor = "character",
+                      yanchor = "character"),
+         prototype = list(xanchor = character(0),
+                          yanchor = character(0)),
          contains = "IheatmapAnnotation")
 
 

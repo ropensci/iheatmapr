@@ -15,7 +15,9 @@
   size = 0.1,
   buffer = 0.005,
   xname = NULL,
-  yname = current_yaxis(p)
+  yname = current_yaxis(p),
+  hjust = NULL,
+  vjust = NULL
 )
 }
 \arguments{
@@ -40,6 +42,12 @@ size of first heatmap}
 \item{xname}{internal name for xaxis}
 
 \item{yname}{internal name for yaxis}
+
+\item{hjust}{horizontal justification for ticktext ("auto", "left",
+"center", "right", or numeric 0, 0.5, 1)}
+
+\item{vjust}{vertical justification for ticktext ("auto", "top", "middle",
+"bottom", or numeric 0, 0.5, 1)}
 }
 \value{
 \code{\link{Iheatmap-class}} object, which can be printed to 
