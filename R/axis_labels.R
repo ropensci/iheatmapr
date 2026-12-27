@@ -110,9 +110,8 @@ textangle_quadrant_sign <- function(textangle){
   if (!is.numeric(textangle) || length(textangle) != 1L || !is.finite(textangle)){
     return(0)
   }
-  rad <- textangle * pi / 180
-  s <- sin(rad) * cos(rad)
-  if (abs(s) < 1e-12) 0 else s
+  # sin(angle) * cos(angle) = sin(2 * angle) / 2, exactly 0 for multiples of 90
+  sinpi(textangle / 90)
 }
 
 default_row_yanchor <- function(side, textangle){

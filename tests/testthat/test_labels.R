@@ -173,6 +173,12 @@ test_that("rotated row labels set default yanchor based on side and textangle",{
     add_row_labels(textangle = 90)
   ann_vert <- to_plotly_list(p_vert)$layout$annotations[[1]]
   expect_null(ann_vert$yanchor)
+
+  # many full turns are no rotation
+  p_turns <- main_heatmap(a) %>%
+    add_row_labels(textangle = 3600000)
+  ann_turns <- to_plotly_list(p_turns)$layout$annotations[[1]]
+  expect_null(ann_turns$yanchor)
 })
 
 test_that("rotated col labels set default xanchor based on side and textangle",{
